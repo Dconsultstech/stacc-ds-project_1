@@ -1,12 +1,10 @@
-# Credit default risk model
+# Credit risk modelling project
 
-A model that estimates default risk for existing credit-card accounts at a fixed point in time, and weighs the cost of each kind of mistake, served live from AWS. It is not for approving new loans.
+A learning project that builds and evaluates credit-risk classification models. The initial milestone uses the German Credit dataset included in this repository. Models are decision-support baselines, not automated credit approval or rejection systems.
 
 ## Data
 
-Default of Credit Card Clients (UCI, CC BY 4.0): 30,000 existing accounts with April–September 2005 payment/bill history and a default flag. State the prediction time and feature availability. Error costs are teaching assumptions in declared units.
-
-- [Default of Credit Card Clients (UCI, CC BY 4.0)](https://archive.ics.uci.edu/dataset/350/default+of+credit+card+clients)
+The current milestone uses `german_credit_data.csv`, a 1,000-row applicant-level dataset with demographic, employment, housing, account, credit amount, duration and purpose fields. The target is `Risk`, with `good` and `bad` labels. The training code maps `good` to 0 and `bad` to 1. The repository does not currently document the dataset's original source/licence or the timestamp at which each field was recorded; those details must be verified before operational use.
 
 Built step by step on the [Stacc Data Science roadmap](https://app.getstacc.org/learn/ds). Each module adds one verified
 milestone to this repository; the commit history is the build log.
